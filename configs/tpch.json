@@ -1,0 +1,16 @@
+{
+  "benchmark": "TPC-H",
+  "scale_factor": 10,
+  "database_path": "${LOGICDB_TPCH_DB}",
+  "workload_path": "../data/workloads/tpch/tpch_sf10_10000.jsonl",
+  "sql_field": "sql",
+  "requests": 10000,
+  "evolution_model": "gpt-5",
+  "engine_threads": 0,
+  "request_workers": 1,
+  "workload_window": 240,
+  "evolution_every": 320,
+  "min_completed": 320,
+  "auxiliary_storage_fraction": 0.10,
+  "output_path": "${LOGICDB_RUN_DIR}/tpch.json"
+}

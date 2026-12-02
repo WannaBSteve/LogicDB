@@ -1,0 +1,19 @@
+workload,stage,seconds
+TPC-H,Advisor,257.110000
+TPC-H,Select,61.910721
+TPC-H,Private construct,28.133444
+TPC-H,Measure/refine,8.198722
+TPC-H,Publish/verify,4.281165
+TPC-H,Request boundary,2.302252
+TPC-DS,Advisor,73.158587
+TPC-DS,Select,4.443809
+TPC-DS,Private construct,4.791134
+TPC-DS,Measure/refine,0.573139
+TPC-DS,Publish/verify,0.886800
+TPC-DS,Request boundary,0.656544
+JOB,Advisor,48.202717
+JOB,Select,8.319831
+JOB,Private construct,10.233173
+JOB,Measure/refine,0.761234
+JOB,Publish/verify,0.823209
+JOB,Request boundary,0.901050

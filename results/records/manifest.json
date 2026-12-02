@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "files": {
+    "tpch_run.json": {
+      "sha256": "0ac79370408e735409a6cf33168fa801034b1b75107109df4838b7e5d5c31a2e",
+      "contents": "TPC-H run configuration, totals, and record links"
+    },
+    "tpch_request_excerpt.jsonl": {
+      "sha256": "08ad8853718bd255316b207753c1101d8317792925657b7dbe643d88ff4c7900",
+      "contents": "Request records at fixed positions in the TPC-H run"
+    },
+    "tpch_phase_latency.csv": {
+      "sha256": "42df8583dd58ae8c1c39db79d6495180080b9c6d1371af85f4af22c7a6b2d7a0",
+      "contents": "Complete latency records for 80 chronological phases"
+    },
+    "tpch_template_latency.csv": {
+      "sha256": "20fa5773420102df47ce84e96796f4b84479c7e1a232fc1cf161b151e1455815",
+      "contents": "Complete latency records for 22 TPC-H templates"
+    }
+  }
+}

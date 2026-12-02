@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "files": {
+    "analytical_quality.csv": {
+      "sha256": "d4731627e722918f64b41d6c177e04c498d80460144c5c2640298408ede511a3",
+      "contents": "NL2SQL and table-reasoning quality"
+    },
+    "heterogeneous_analytics.csv": {
+      "sha256": "f28a2aeb70756db13ffc4207f19f8f9d2649101eef951fe04fea4bb9cc261c1a",
+      "contents": "DataSpace and MultiModalQA results"
+    },
+    "olap_performance.csv": {
+      "sha256": "19a66ef0b5100d0ec67db909b26f5d037e4837455287e2a95ae664353aaa4f74",
+      "contents": "TPC-H, TPC-DS, and JOB completion times"
+    },
+    "olap_engines.csv": {
+      "sha256": "d003e0f0b85a5485e01ea92758b51dbb064d2227db604a1c76d1c955d5359ee7",
+      "contents": "Cross-engine completion times and timeout lower bounds"
+    },
+    "evolution_cost.csv": {
+      "sha256": "e1c84f338450eac1e2af5143393051076e2ceb6a0fb9f2d451dc59091f240286",
+      "contents": "Stage-level evolution time"
+    },
+    "workload_drift.csv": {
+      "sha256": "637b38e046c65dd33c6f15b21378c8a0684692f4c3298bf815a7ef039b4f8eda",
+      "contents": "TPC-H phase and template drift summary"
+    },
+    "evolution_safeguards.csv": {
+      "sha256": "8c1a0ac66d13c46ce34f2b00a1f1835c2e24991d0a28567a0508c0f4c29f9b96",
+      "contents": "Selection, refinement, publication, and storage outcomes"
+    },
+    "evolution_family_ablation.csv": {
+      "sha256": "227fba70ae67178fff7a4a661e9d8e14d6d4117fbce09a422c53c70145c191e6",
+      "contents": "JOB operation-family ablation"
+    },
+    "cooptimization_ablation.csv": {
+      "sha256": "6b10ad2faee7f92001457343458967ce963125afaec5de45638dd93712b6b619",
+      "contents": "Component and directional co-optimization ablations"
+    }
+  }
+}

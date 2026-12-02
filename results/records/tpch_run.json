@@ -1,0 +1,73 @@
+{
+  "benchmark": "TPC-H",
+  "scale_factor": 10,
+  "workload": {
+    "path": "data/workloads/tpch/tpch_sf10_10000.jsonl",
+    "requests": 10000,
+    "phases": 80,
+    "templates": 22,
+    "sha256": "46f6c5785d3f40073bf6e6c0a30484d4e3f7ebfa22ff8055617c6ff28ef78e33"
+  },
+  "configuration": {
+    "engine": "DuckDB 1.4.4",
+    "engine_threads": "os.cpu_count()",
+    "request_workers": 1,
+    "workload_window": 240,
+    "evolution_every": 320,
+    "auxiliary_storage_fraction": 0.1
+  },
+  "measurements": {
+    "duckdb": {
+      "query_execution_s": 1462.9646738767624,
+      "runner_overhead_s": 0.00009206496179103851,
+      "total_s": 1462.9647659417242
+    },
+    "logicdb": {
+      "query_execution_s": 902.0733256042004,
+      "request_boundary_s": 57.24700331687927,
+      "total_s": 959.3203289210796,
+      "speedup": 1.5250013179508863
+    }
+  },
+  "drift": {
+    "faster_phases": 60,
+    "faster_templates": 21,
+    "maximum_template_speedup": 14.723608346037706,
+    "regressing_template_id": 2,
+    "regressing_template_latency_change_percent": 4.68945536763965
+  },
+  "records": {
+    "request_excerpt": {
+      "path": "results/records/tpch_request_excerpt.jsonl",
+      "sha256": "08ad8853718bd255316b207753c1101d8317792925657b7dbe643d88ff4c7900",
+      "selection": {
+        "positions": "beginning, first evolution boundary, midpoint, and final phase",
+        "request_ids": [
+          0,
+          1,
+          2,
+          318,
+          319,
+          320,
+          321,
+          322,
+          4998,
+          4999,
+          5000,
+          5001,
+          9997,
+          9998,
+          9999
+        ]
+      }
+    },
+    "phase_latency": {
+      "path": "results/records/tpch_phase_latency.csv",
+      "sha256": "42df8583dd58ae8c1c39db79d6495180080b9c6d1371af85f4af22c7a6b2d7a0"
+    },
+    "template_latency": {
+      "path": "results/records/tpch_template_latency.csv",
+      "sha256": "20fa5773420102df47ce84e96796f4b84479c7e1a232fc1cf161b151e1455815"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "benchmark": "TPC-DS",
+  "scale_factor": 10,
+  "database_path": "${LOGICDB_TPCDS_DB}",
+  "workload_path": "../data/workloads/tpcds/tpcds_sf10_1000.jsonl",
+  "sql_field": "sql",
+  "requests": 1000,
+  "evolution_model": "gpt-5",
+  "engine_threads": 8,
+  "request_workers": 1,
+  "workload_window": 240,
+  "evolution_every": 320,
+  "min_completed": 320,
+  "auxiliary_storage_fraction": 0.10,
+  "output_path": "${LOGICDB_RUN_DIR}/tpcds.json"
+}

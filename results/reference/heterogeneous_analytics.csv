@@ -1,0 +1,15 @@
+benchmark,approach,metric,value,unit
+DataSpace,Direct,Task accuracy,21.88,percent
+DataSpace,Direct,End-to-end time,78.83,minutes
+DataSpace,LogicDB w/o evolution,Task accuracy,68.75,percent
+DataSpace,LogicDB w/o evolution,End-to-end time,88.95,minutes
+DataSpace,LogicDB w/o evolution,Preparation time,163.25,seconds
+DataSpace,LogicDB,Task accuracy,71.88,percent
+DataSpace,LogicDB,End-to-end time,70.59,minutes
+DataSpace,LogicDB,Preparation time,92.88,seconds
+MultiModalQA,Direct,EM,74.48,percent
+MultiModalQA,Direct,F1,81.73,percent
+MultiModalQA,LogicDB w/o evolution,EM,84.38,percent
+MultiModalQA,LogicDB w/o evolution,F1,88.37,percent
+MultiModalQA,LogicDB,EM,85.42,percent
+MultiModalQA,LogicDB,F1,89.39,percent

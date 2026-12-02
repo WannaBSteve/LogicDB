@@ -1,0 +1,19 @@
+benchmark,variant,accuracy,latency_s_per_request,study
+Spider,w/o both,78.2,34.19,component
+Spider,w/o evolution,84.1,40.55,component
+Spider,w/o serving,77.5,36.79,component
+Spider,w/o coupling,83.3,39.94,component
+Spider,LogicDB,87.4,30.98,component
+BIRD,w/o both,45.9,50.32,component
+BIRD,w/o evolution,57.6,68.92,component
+BIRD,w/o serving,48.5,45.11,component
+BIRD,w/o coupling,54.9,51.69,component
+BIRD,LogicDB,63.2,42.92,component
+Spider,w/o coupling,83.3,39.94,directional
+Spider,serving-to-evolution only,84.0,34.78,directional
+Spider,evolution-to-serving only,86.4,38.13,directional
+Spider,LogicDB,87.4,30.98,directional
+BIRD,w/o coupling,54.9,51.69,directional
+BIRD,serving-to-evolution only,55.2,46.50,directional
+BIRD,evolution-to-serving only,58.8,49.17,directional
+BIRD,LogicDB,63.2,42.92,directional

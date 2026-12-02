@@ -1,0 +1,20 @@
+{
+  "tpch": {
+    "path": "tpch/tpch_sf10_10000.jsonl",
+    "records": 10000,
+    "sha256": "46f6c5785d3f40073bf6e6c0a30484d4e3f7ebfa22ff8055617c6ff28ef78e33",
+    "fields": ["request_id", "phase_id", "template_id", "seed", "sql"]
+  },
+  "tpcds": {
+    "path": "tpcds/tpcds_sf10_1000.jsonl",
+    "records": 1000,
+    "sha256": "6320cf5de486460202c03918c5eb2b4a43bebfbe5c3c0244bec294c396aaac20",
+    "fields": ["request_id", "phase_id", "template_id", "seed", "sql"]
+  },
+  "job": {
+    "path": "job/job_1130.jsonl",
+    "records": 1130,
+    "sha256": "6112784273cd59c90cf309ffa12eb26f9d7ac9b4c4016707db19a7ec490a34be",
+    "fields": ["request_id", "phase_id", "position_in_phase", "template_id", "sql"]
+  }
+}

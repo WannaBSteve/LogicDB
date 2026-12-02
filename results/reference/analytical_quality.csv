@@ -1,0 +1,45 @@
+benchmark,model,approach,metric,value
+Spider,GPT-5-mini,ChatGPT-SQL,EX,74.8
+Spider,GPT-5-mini,DAIL-SQL,EX,80.5
+Spider,GPT-5-mini,DIN-SQL,EX,76.4
+Spider,GPT-5-mini,MAC-SQL,EX,80.5
+Spider,GPT-5-mini,LogicDB w/o evolution,EX,84.1
+Spider,GPT-5-mini,LogicDB,EX,87.4
+Spider,Qwen3-8B,ChatGPT-SQL,EX,75.9
+Spider,Qwen3-8B,LogicDB w/o evolution,EX,82.3
+Spider,Qwen3-8B,LogicDB,EX,83.4
+Spider,GPT-OSS-20B,ChatGPT-SQL,EX,73.4
+Spider,GPT-OSS-20B,LogicDB w/o evolution,EX,78.5
+Spider,GPT-OSS-20B,LogicDB,EX,81.0
+Spider,GPT-5-mini,ChatGPT-SQL,TS,62.1
+Spider,GPT-5-mini,DAIL-SQL,TS,69.5
+Spider,GPT-5-mini,DIN-SQL,TS,68.0
+Spider,GPT-5-mini,MAC-SQL,TS,65.7
+Spider,GPT-5-mini,LogicDB w/o evolution,TS,80.3
+Spider,GPT-5-mini,LogicDB,TS,84.6
+Spider,Qwen3-8B,ChatGPT-SQL,TS,66.2
+Spider,Qwen3-8B,LogicDB w/o evolution,TS,73.5
+Spider,Qwen3-8B,LogicDB,TS,78.7
+Spider,GPT-OSS-20B,ChatGPT-SQL,TS,64.8
+Spider,GPT-OSS-20B,LogicDB w/o evolution,TS,69.9
+Spider,GPT-OSS-20B,LogicDB,TS,72.7
+BIRD,GPT-5-mini,ChatGPT-SQL,EX,45.9
+BIRD,GPT-5-mini,DAIL-SQL,EX,56.6
+BIRD,GPT-5-mini,DIN-SQL,EX,59.8
+BIRD,GPT-5-mini,MAC-SQL,EX,59.0
+BIRD,GPT-5-mini,LogicDB w/o evolution,EX,57.6
+BIRD,GPT-5-mini,LogicDB,EX,63.2
+BIRD,Qwen3-8B,ChatGPT-SQL,EX,43.8
+BIRD,Qwen3-8B,LogicDB w/o evolution,EX,53.9
+BIRD,Qwen3-8B,LogicDB,EX,57.5
+BIRD,GPT-OSS-20B,ChatGPT-SQL,EX,42.6
+BIRD,GPT-OSS-20B,LogicDB w/o evolution,EX,50.4
+BIRD,GPT-OSS-20B,LogicDB,EX,54.1
+WTQ,GPT-5-mini,ReAcTable,Accuracy,60.0
+WTQ,GPT-5-mini,RePanda,Accuracy,79.3
+WTQ,GPT-5-mini,LogicDB w/o evolution,Accuracy,71.0
+WTQ,GPT-5-mini,LogicDB,Accuracy,74.3
+TabFact,GPT-5-mini,ReAcTable,Accuracy,82.0
+TabFact,GPT-5-mini,RePanda,Accuracy,89.5
+TabFact,GPT-5-mini,LogicDB w/o evolution,Accuracy,87.8
+TabFact,GPT-5-mini,LogicDB,Accuracy,89.6

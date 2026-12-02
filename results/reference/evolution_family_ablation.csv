@@ -1,0 +1,9 @@
+workload,configuration,completion_s
+JOB,DuckDB,160.9
+JOB,Layout only,110.7
+JOB,Index only,109.1
+JOB,Reusable computation only,101.3
+JOB,w/o layout,100.8
+JOB,w/o index,98.6
+JOB,w/o reusable computation,99.1
+JOB,LogicDB,72.4

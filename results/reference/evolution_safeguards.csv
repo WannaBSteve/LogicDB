@@ -1,0 +1,4 @@
+workload,requests,assessed,rejected,measured,removed,rollbacks,published,retired,peak_auxiliary_storage_percent,post_reclamation_percent
+TPC-H,10000,89,55,34,13,5,21,19,4.37,0.17
+TPC-DS,1000,56,25,31,16,1,15,1,0.40,
+JOB,1130,23,11,12,4,1,8,4,0.029,

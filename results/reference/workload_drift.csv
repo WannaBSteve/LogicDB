@@ -1,0 +1,8 @@
+workload,measure,value,unit
+TPC-H,total_phases,80,count
+TPC-H,faster_phases,60,count
+TPC-H,total_templates,22,count
+TPC-H,faster_templates,21,count
+TPC-H,maximum_template_speedup,14.72,x
+TPC-H,regressing_template,T2,template
+TPC-H,regressing_template_latency_change,4.69,percent
