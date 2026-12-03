@@ -1,0 +1,16 @@
+/* A compact key sits above the diagram; the animation starts with the system. */
+#head .t, #head > .dim, #head .rule { display: none; }
+#head { top: 3px; }
+#head > div:not(.t):not(.dim):not(.rule) { margin-top: 3px !important; }
+.box { font-size: 15px; line-height: 1.35; padding: 16px 12px 10px 45px; }
+.box .ttl, .box .sub, .box .c { text-align: left; }
+.ttl { font-size: 16px; }
+.sub, .c { font-size: 13.5px; }
+.group .glg { font-size: 13px; }
+#evolution .glg { top: auto; bottom: -10px; left: 16px; }
+.lbl { font-size: 13px; }
+.box::before {
+  content: ''; position: absolute; top: 22px; left: 13px;
+  width: 25px; height: 25px; background-repeat: no-repeat;
+  background-position: center; background-size: contain; opacity: .9;
+}

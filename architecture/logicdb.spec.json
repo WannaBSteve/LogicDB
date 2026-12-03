@@ -1,0 +1,401 @@
+{
+  "lang": "en",
+  "pageTitle": "LogicDB architecture",
+  "width": 1280,
+  "theme": "drafting",
+  "layers": [
+    {
+      "id": "serve",
+      "label": "Serving agent",
+      "color": "blue"
+    },
+    {
+      "id": "shared",
+      "label": "Shared infrastructure",
+      "color": "purple"
+    },
+    {
+      "id": "evolve",
+      "label": "Database evolution",
+      "color": "green"
+    }
+  ],
+  "flows": [
+    {
+      "id": "request",
+      "label": "Request",
+      "color": "blue"
+    },
+    {
+      "id": "observation",
+      "label": "Observation",
+      "color": "amber"
+    },
+    {
+      "id": "operation",
+      "label": "Operation access",
+      "color": "purple"
+    },
+    {
+      "id": "state",
+      "label": "State access",
+      "color": "cyan",
+      "dash": true
+    },
+    {
+      "id": "evolution",
+      "label": "Evolution",
+      "color": "green"
+    }
+  ],
+  "groups": [
+    {
+      "id": "serving",
+      "label": "01  SERVING AGENT",
+      "x": 16,
+      "y": 118,
+      "w": 1248,
+      "h": 180,
+      "color": "blue"
+    },
+    {
+      "id": "infra",
+      "label": "SHARED INFRASTRUCTURE",
+      "x": 16,
+      "y": 360,
+      "w": 1248,
+      "h": 170,
+      "color": "purple",
+      "solid": true
+    },
+    {
+      "id": "evolution",
+      "label": "02  DATABASE EVOLUTION",
+      "x": 16,
+      "y": 640,
+      "w": 1248,
+      "h": 185,
+      "color": "green"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "request",
+      "short": "Analytical question",
+      "layer": "serve",
+      "x": 36,
+      "y": 145,
+      "w": 210,
+      "h": 128,
+      "title": "Analytical question",
+      "sub": "Question over the database",
+      "lines": [
+        "Revenue by region?"
+      ]
+    },
+    {
+      "id": "sketch",
+      "short": "Analytical sketch",
+      "layer": "serve",
+      "x": 302,
+      "y": 145,
+      "w": 210,
+      "h": 128,
+      "title": "Analytical sketch",
+      "sub": "Waypoints + checks",
+      "lines": [
+        "Resolved in sequence"
+      ]
+    },
+    {
+      "id": "solve",
+      "short": "Waypoint solver",
+      "layer": "serve",
+      "x": 568,
+      "y": 145,
+      "w": 222,
+      "h": 128,
+      "title": "Waypoint solver",
+      "sub": "Inspect · link · execute",
+      "lines": [
+        "Validate + revisit"
+      ]
+    },
+    {
+      "id": "answer",
+      "short": "Checked answer",
+      "layer": "serve",
+      "x": 1050,
+      "y": 145,
+      "w": 194,
+      "h": 128,
+      "title": "Checked answer",
+      "sub": "Solved waypoints",
+      "lines": [
+        "Request result"
+      ]
+    },
+    {
+      "id": "workload",
+      "short": "Workload context",
+      "layer": "shared",
+      "x": 80,
+      "y": 392,
+      "w": 286,
+      "h": 112,
+      "title": "Workload context",
+      "sub": "Execution trace + evidence",
+      "lines": [
+        "Access footprint"
+      ]
+    },
+    {
+      "id": "openops",
+      "short": "OpenOps",
+      "layer": "shared",
+      "x": 497,
+      "y": 392,
+      "w": 286,
+      "h": 112,
+      "title": "OpenOps",
+      "sub": "Shared operation registry",
+      "lines": [
+        "Contracts + capabilities"
+      ]
+    },
+    {
+      "id": "state",
+      "short": "Database state",
+      "layer": "shared",
+      "x": 914,
+      "y": 392,
+      "w": 286,
+      "h": 112,
+      "title": "Database state",
+      "sub": "Schema + published objects",
+      "lines": [
+        "Visible to later requests"
+      ]
+    },
+    {
+      "id": "advise",
+      "short": "Advisors",
+      "layer": "evolve",
+      "x": 36,
+      "y": 670,
+      "w": 208,
+      "h": 130,
+      "title": "Advisors",
+      "sub": "Layout · index · reuse",
+      "lines": [
+        "Observed-work proposals"
+      ]
+    },
+    {
+      "id": "select",
+      "short": "Joint selection",
+      "layer": "evolve",
+      "x": 286,
+      "y": 670,
+      "w": 208,
+      "h": 130,
+      "title": "Joint selection",
+      "sub": "Routes + budgets",
+      "lines": [
+        "Compatible target"
+      ]
+    },
+    {
+      "id": "build",
+      "short": "Private build",
+      "layer": "evolve",
+      "x": 536,
+      "y": 670,
+      "w": 208,
+      "h": 130,
+      "title": "Private build",
+      "sub": "Outside published state",
+      "lines": [
+        "Measure build cost"
+      ]
+    },
+    {
+      "id": "replay",
+      "short": "Paired replay",
+      "layer": "evolve",
+      "x": 786,
+      "y": 670,
+      "w": 208,
+      "h": 130,
+      "title": "Paired replay",
+      "sub": "Results + latency",
+      "lines": [
+        "Refine harmful actions"
+      ]
+    },
+    {
+      "id": "publish",
+      "short": "Publication",
+      "layer": "evolve",
+      "x": 1036,
+      "y": 670,
+      "w": 208,
+      "h": 130,
+      "title": "Publication",
+      "sub": "Version + result checks",
+      "lines": [
+        "Update DB state"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "request.r",
+      "to": "sketch.l",
+      "flow": "request",
+      "label": "question",
+      "labelPos": [
+        274,
+        130
+      ]
+    },
+    {
+      "from": "sketch.r",
+      "to": "solve.l",
+      "flow": "request",
+      "label": "waypoints",
+      "labelPos": [
+        542,
+        130
+      ]
+    },
+    {
+      "from": "solve.r",
+      "to": "answer.l",
+      "flow": "request",
+      "label": "validated work",
+      "labelPos": [
+        922,
+        130
+      ]
+    },
+    {
+      "from": "solve.b@0.22",
+      "to": "workload.t@0.80",
+      "flow": "observation",
+      "label": "trace + support",
+      "labelPos": [
+        411,
+        307
+      ],
+      "mid": 315
+    },
+    {
+      "from": "openops.t@0.63",
+      "to": "solve.b@0.35",
+      "flow": "operation",
+      "label": "available operations",
+      "labelPos": [
+        713,
+        316
+      ],
+      "mid": 330
+    },
+    {
+      "from": "state.t@0.16",
+      "to": "solve.b@0.83",
+      "flow": "state",
+      "label": "schema + objects",
+      "labelPos": [
+        855,
+        293
+      ],
+      "mid": 297
+    },
+    {
+      "from": "workload.b@0.21",
+      "to": "advise.t@0.70",
+      "flow": "observation",
+      "label": "observed demand",
+      "labelPos": [
+        136,
+        586
+      ],
+      "mid": 585
+    },
+    {
+      "from": "openops.b@0.22",
+      "to": "advise.t@0.95",
+      "flow": "operation",
+      "label": "action contracts",
+      "labelPos": [
+        410,
+        608
+      ],
+      "mid": 612
+    },
+    {
+      "from": "state.b@0.20",
+      "to": "build.t@0.92",
+      "flow": "state",
+      "label": "current state",
+      "labelPos": [
+        797,
+        555
+      ],
+      "mid": 566
+    },
+    {
+      "from": "advise.r",
+      "to": "select.l",
+      "flow": "evolution",
+      "label": "candidates",
+      "labelPos": [
+        304,
+        646
+      ]
+    },
+    {
+      "from": "select.r",
+      "to": "build.l",
+      "flow": "evolution",
+      "label": "target",
+      "labelPos": [
+        514,
+        652
+      ]
+    },
+    {
+      "from": "build.r",
+      "to": "replay.l",
+      "flow": "evolution",
+      "label": "build",
+      "labelPos": [
+        771,
+        623
+      ]
+    },
+    {
+      "from": "replay.r",
+      "to": "publish.l",
+      "flow": "evolution",
+      "label": "measure + refine",
+      "labelPos": [
+        1014,
+        652
+      ]
+    },
+    {
+      "from": "publish.t@0.78",
+      "to": "state.b@0.82",
+      "flow": "evolution",
+      "label": "publish",
+      "labelPos": [
+        1163,
+        589
+      ],
+      "mid": 592
+    }
+  ],
+  "wireLegend": false
+}

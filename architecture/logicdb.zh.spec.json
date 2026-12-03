@@ -1,0 +1,401 @@
+{
+  "lang": "zh-CN",
+  "pageTitle": "LogicDB 架构",
+  "width": 1280,
+  "theme": "drafting",
+  "layers": [
+    {
+      "id": "serve",
+      "label": "分析 Agent",
+      "color": "blue"
+    },
+    {
+      "id": "shared",
+      "label": "共享基础层",
+      "color": "purple"
+    },
+    {
+      "id": "evolve",
+      "label": "数据库演化",
+      "color": "green"
+    }
+  ],
+  "flows": [
+    {
+      "id": "request",
+      "label": "请求",
+      "color": "blue"
+    },
+    {
+      "id": "observation",
+      "label": "执行观测",
+      "color": "amber"
+    },
+    {
+      "id": "operation",
+      "label": "算子访问",
+      "color": "purple"
+    },
+    {
+      "id": "state",
+      "label": "状态访问",
+      "color": "cyan",
+      "dash": true
+    },
+    {
+      "id": "evolution",
+      "label": "演化",
+      "color": "green"
+    }
+  ],
+  "groups": [
+    {
+      "id": "serving",
+      "label": "01  分析 AGENT",
+      "x": 16,
+      "y": 118,
+      "w": 1248,
+      "h": 180,
+      "color": "blue"
+    },
+    {
+      "id": "infra",
+      "label": "共享基础层",
+      "x": 16,
+      "y": 360,
+      "w": 1248,
+      "h": 170,
+      "color": "purple",
+      "solid": true
+    },
+    {
+      "id": "evolution",
+      "label": "02  数据库演化",
+      "x": 16,
+      "y": 640,
+      "w": 1248,
+      "h": 185,
+      "color": "green"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "request",
+      "short": "分析问题",
+      "layer": "serve",
+      "x": 36,
+      "y": 145,
+      "w": 210,
+      "h": 128,
+      "title": "分析问题",
+      "sub": "面向数据库提问",
+      "lines": [
+        "哪个区域营收最高？"
+      ]
+    },
+    {
+      "id": "sketch",
+      "short": "分析草图",
+      "layer": "serve",
+      "x": 302,
+      "y": 145,
+      "w": 210,
+      "h": 128,
+      "title": "分析草图",
+      "sub": "检查点 + 校验",
+      "lines": [
+        "逐个求解"
+      ]
+    },
+    {
+      "id": "solve",
+      "short": "检查点求解",
+      "layer": "serve",
+      "x": 568,
+      "y": 145,
+      "w": 222,
+      "h": 128,
+      "title": "检查点求解",
+      "sub": "探查 · 关联 · 执行",
+      "lines": [
+        "校验与重访"
+      ]
+    },
+    {
+      "id": "answer",
+      "short": "核对后的答案",
+      "layer": "serve",
+      "x": 1050,
+      "y": 145,
+      "w": 194,
+      "h": 128,
+      "title": "核对后的答案",
+      "sub": "组合已完成检查点",
+      "lines": [
+        "本次请求的结果"
+      ]
+    },
+    {
+      "id": "workload",
+      "short": "负载上下文",
+      "layer": "shared",
+      "x": 80,
+      "y": 392,
+      "w": 286,
+      "h": 112,
+      "title": "负载上下文",
+      "sub": "执行轨迹 + 有效证据",
+      "lines": [
+        "数据访问足迹"
+      ]
+    },
+    {
+      "id": "openops",
+      "short": "OpenOps",
+      "layer": "shared",
+      "x": 497,
+      "y": 392,
+      "w": 286,
+      "h": 112,
+      "title": "OpenOps",
+      "sub": "共享操作注册表",
+      "lines": [
+        "契约 + 能力"
+      ]
+    },
+    {
+      "id": "state",
+      "short": "数据库状态",
+      "layer": "shared",
+      "x": 914,
+      "y": 392,
+      "w": 286,
+      "h": 112,
+      "title": "数据库状态",
+      "sub": "模式 + 已发布对象",
+      "lines": [
+        "供后续请求使用"
+      ]
+    },
+    {
+      "id": "advise",
+      "short": "候选生成",
+      "layer": "evolve",
+      "x": 36,
+      "y": 670,
+      "w": 208,
+      "h": 130,
+      "title": "候选生成",
+      "sub": "布局 · 索引 · 复用",
+      "lines": [
+        "基于已观察工作"
+      ]
+    },
+    {
+      "id": "select",
+      "short": "联合选择",
+      "layer": "evolve",
+      "x": 286,
+      "y": 670,
+      "w": 208,
+      "h": 130,
+      "title": "联合选择",
+      "sub": "访问路径 + 预算",
+      "lines": [
+        "兼容的目标配置"
+      ]
+    },
+    {
+      "id": "build",
+      "short": "私有构建",
+      "layer": "evolve",
+      "x": 536,
+      "y": 670,
+      "w": 208,
+      "h": 130,
+      "title": "私有构建",
+      "sub": "已发布状态之外",
+      "lines": [
+        "测量构建开销"
+      ]
+    },
+    {
+      "id": "replay",
+      "short": "成对重放",
+      "layer": "evolve",
+      "x": 786,
+      "y": 670,
+      "w": 208,
+      "h": 130,
+      "title": "成对重放",
+      "sub": "比较结果与延迟",
+      "lines": [
+        "修正有害动作"
+      ]
+    },
+    {
+      "id": "publish",
+      "short": "发布",
+      "layer": "evolve",
+      "x": 1036,
+      "y": 670,
+      "w": 208,
+      "h": 130,
+      "title": "发布",
+      "sub": "版本 + 结果检查",
+      "lines": [
+        "更新数据库状态"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "request.r",
+      "to": "sketch.l",
+      "flow": "request",
+      "label": "问题",
+      "labelPos": [
+        274,
+        130
+      ]
+    },
+    {
+      "from": "sketch.r",
+      "to": "solve.l",
+      "flow": "request",
+      "label": "检查点",
+      "labelPos": [
+        542,
+        130
+      ]
+    },
+    {
+      "from": "solve.r",
+      "to": "answer.l",
+      "flow": "request",
+      "label": "有效执行",
+      "labelPos": [
+        922,
+        130
+      ]
+    },
+    {
+      "from": "solve.b@0.22",
+      "to": "workload.t@0.80",
+      "flow": "observation",
+      "label": "轨迹 + 证据",
+      "labelPos": [
+        411,
+        307
+      ],
+      "mid": 315
+    },
+    {
+      "from": "openops.t@0.63",
+      "to": "solve.b@0.35",
+      "flow": "operation",
+      "label": "可用操作",
+      "labelPos": [
+        713,
+        316
+      ],
+      "mid": 330
+    },
+    {
+      "from": "state.t@0.16",
+      "to": "solve.b@0.83",
+      "flow": "state",
+      "label": "模式 + 对象",
+      "labelPos": [
+        855,
+        293
+      ],
+      "mid": 297
+    },
+    {
+      "from": "workload.b@0.21",
+      "to": "advise.t@0.70",
+      "flow": "observation",
+      "label": "已观察需求",
+      "labelPos": [
+        136,
+        586
+      ],
+      "mid": 585
+    },
+    {
+      "from": "openops.b@0.22",
+      "to": "advise.t@0.95",
+      "flow": "operation",
+      "label": "操作契约",
+      "labelPos": [
+        410,
+        608
+      ],
+      "mid": 612
+    },
+    {
+      "from": "state.b@0.20",
+      "to": "build.t@0.92",
+      "flow": "state",
+      "label": "当前状态",
+      "labelPos": [
+        797,
+        555
+      ],
+      "mid": 566
+    },
+    {
+      "from": "advise.r",
+      "to": "select.l",
+      "flow": "evolution",
+      "label": "候选",
+      "labelPos": [
+        304,
+        646
+      ]
+    },
+    {
+      "from": "select.r",
+      "to": "build.l",
+      "flow": "evolution",
+      "label": "目标",
+      "labelPos": [
+        514,
+        652
+      ]
+    },
+    {
+      "from": "build.r",
+      "to": "replay.l",
+      "flow": "evolution",
+      "label": "私有构建",
+      "labelPos": [
+        771,
+        623
+      ]
+    },
+    {
+      "from": "replay.r",
+      "to": "publish.l",
+      "flow": "evolution",
+      "label": "测量与修正",
+      "labelPos": [
+        1014,
+        652
+      ]
+    },
+    {
+      "from": "publish.t@0.78",
+      "to": "state.b@0.82",
+      "flow": "evolution",
+      "label": "发布",
+      "labelPos": [
+        1163,
+        589
+      ],
+      "mid": 592
+    }
+  ],
+  "wireLegend": false
+}

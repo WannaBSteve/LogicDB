@@ -1,20 +1,33 @@
-# LogicDB
+<p align="center"><img src="docs/logicdb-mark.svg" width="76" alt="LogicDB mark"></p>
 
-LogicDB couples analytical serving with database evolution. Each request is
-resolved through a checked analytical sketch. Its execution trace and
-analytical evidence update a compact workload profile, which guides physical
-changes for later requests. A change becomes visible only after private
-construction, paired replay, and publication checks.
+<h1 align="center">LogicDB</h1>
 
-```text
-analytical request
-       |
-       v
-sketch-guided serving ---- execution trace + analytical evidence ----+
-       ^                                                             |
-       |                                                             v
-published database state <---------- database evolution <---- workload profile
-```
+<p align="center"><strong>Analytical work that improves the database it runs on.</strong></p>
+
+<p align="center">
+  <a href="#quick-start">Run the local demo</a> &nbsp;&middot;&nbsp;
+  <a href="#serving-and-evolution">How the loop works</a> &nbsp;&middot;&nbsp;
+  <a href="docs/reproduction.md">Reproduce experiments</a>
+</p>
+
+An analytical answer reveals more than a result. It shows what the request
+needed from the database and where the work was spent. LogicDB carries that
+information forward. The serving agent resolves a question through checked
+waypoints and records the execution behind the answer. The evolution agent
+uses that evidence to choose physical changes, measures them by paired replay,
+and publishes the changes that hold up. Later requests run against the new
+database state.
+
+<p align="center">
+  <a href="architecture/logicdb.html"><img src="architecture/logicdb.gif" width="1200" alt="Animated LogicDB architecture: checked serving, analytical evidence, workload-driven evolution, and published-state feedback"></a>
+</p>
+
+<p align="center">
+  <a href="architecture/logicdb.html">Interactive diagram</a> &nbsp;&middot;&nbsp;
+  <a href="architecture/logicdb.png">High-resolution image</a> &nbsp;&middot;&nbsp;
+  <a href="architecture/logicdb.zh.html">中文版</a> &nbsp;&middot;&nbsp;
+  <a href="architecture/README.md">Diagram source</a>
+</p>
 
 ## Quick start
 
